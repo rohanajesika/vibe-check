@@ -59,3 +59,20 @@ PRE-SUBMIT REVIEW (brief requirement -> evidence):
   - No placeholder/filler/invented numbers: "Forty lines" = wc -l 40; every
     artifact named exists in this repo.
   - Freshness: no spaghetti/legacy/TODO trope; bureaucracy metaphor is new.
+
+KIT CHECK (DRAFT bundle, 2026-12-06 10:58 WIB — bundle without usage rows):
+  13 passed, 1 failed, 5 skipped, 5 checked at submission.
+  Passes include: competition_open, snapshot, license_osi, entrypoint,
+  transcripts_present/recorded, thinking_wellformed, thinking_in_window,
+  thinking_reproduces (95.1% authored, 137/144 lines; main.ts 27 authored
+  lines), thinking_turns (32 turns, at least 5 required), thinking_revised
+  (main.ts final content from 2 writes), transcripts_run_record,
+  thinking_own_work.
+  Sole failure: thinking_priced — 0 usage rows attached, because Muse writes
+  a turn's usage rows only when the turn ends. NOT a defect of the entry:
+  the submit session (fresh, after this build session ends) re-runs the
+  muse.db SELECT for agent 5ef4fd0d-08cd-42b5-ad08-251f16887da0, bundles
+  again with --muse-usage, re-checks (expect 14 passed, 0 failed), then submits.
+  DRAFT bundle: ~/workspace/makefun/vibe-check-transcripts-DRAFT.tar.gz
+  (sha256 2e298595985fbc41da78cda2518ba8b74f898d115aa8f56e0187528e48128057) —
+  DO NOT submit the DRAFT bundle.
